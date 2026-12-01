@@ -17,7 +17,7 @@ The teacher creates a room, the class joins with a PIN, and the answers turn int
 ![Playwright](https://img.shields.io/badge/Playwright-E2E-2EAD33?logo=playwright&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-deploy-000000?logo=vercel&logoColor=white)
 
-<img width="2065" height="1546" alt="Group 1" src="https://github.com/user-attachments/assets/dc307b52-7f9b-4ca5-a1ee-f206e9f6f217" />
+<img width="1874" height="964" alt="Quimera Screenshots" src="https://github.com/user-attachments/assets/21be3cac-569b-4564-b2cf-1c3644cb66e1" />
 
 </div>
 
